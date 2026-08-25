@@ -42,7 +42,7 @@ class _AddMovieScreenState extends State<AddMovieScreen> {
         padding: const EdgeInsets.all(16),
         child: Form(
           key: _formKey,
-          child: Column(
+          child: ListView(
               children: [
                 TextFormField(
                   controller: titleController,
